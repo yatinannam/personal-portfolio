@@ -11,18 +11,19 @@ const experience = [
     points: [
       "Working with APAC teams to understand business processes and deliver software-driven solutions",
       "Automating manual workflows to cut the number of steps involved",
+      "Delivering in Agile sprints with the regional team",
     ],
   },
   {
     title: "Full Stack Intern",
     org: "EvoDoc",
-    period: "May 2026 — Present",
+    period: "May 2026 — Nov 2026",
     description:
-      "Digitizing hospital workflows across OPD, patient management, and clinical operations for live healthcare use.",
+      "Digitized hospital workflows across OPD, patient management, and clinical operations for a live hospital deployment.",
     points: [
-      "Full-stack features for production healthcare applications",
-      "Next.js, React, TypeScript, Supabase, REST APIs, and AWS",
-      "Translating hospital processes into scalable software",
+      "Built full-stack features for production healthcare applications",
+      "Next.js, React, TypeScript, PostgreSQL (Supabase), REST APIs, and AWS",
+      "Translated hospital processes into scalable software",
     ],
   },
   {

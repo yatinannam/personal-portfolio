@@ -48,6 +48,22 @@ const projects: Project[] = [
     github: "https://github.com/yatinannam/Veyl",
   },
   {
+    slug: "island",
+    title: "Island",
+    period: "2026",
+    metric: "Windows 10/11 · public release",
+    tagline:
+      "A notch-style panel for the top of the Windows screen: hover the edge to control music, keep files at hand, and follow Claude Code sessions.",
+    points: [
+      "Electron app with two C# helpers (1,600+ lines) that read Windows media sessions through WinRT and call Win32 APIs via P/Invoke",
+      "Helpers talk to the app over named pipes for live status, permission prompts, and bringing the right window to the front",
+      "Camera and microphone indicators, a drag-and-drop file shelf, and a canvas-drawn glass effect that never steals focus",
+      "178 automated tests; builds with the C# compiler that ships with Windows, so no .NET SDK is needed",
+    ],
+    tech: ["C#", "JavaScript", "Electron", "WinRT", "Win32", "Bun"],
+    github: "https://github.com/yatinannam/island",
+  },
+  {
     slug: "cross-cutting",
     title: "Cross-Cutting",
     period: "2026",
@@ -119,10 +135,26 @@ const projects: Project[] = [
     points: [
       "Finds listening sockets, probes them, and fingerprints frameworks like Next.js, Vite, FastAPI, and Spring",
       "A loopback reverse proxy records live HTTP traffic for diagnostics, baselines, and anomaly detection",
-      "Local-first, cross-platform, and shipped with CodeQL, govulncheck, and signed release provenance",
+      "Summarizes traffic into p50/p95/p99 latency and error rates, and flags regressions against a saved baseline",
+      "Local-first, cross-platform, 307 Go tests, and shipped with CodeQL, govulncheck, and signed release provenance",
     ],
     tech: ["Go", "CLI", "TUI", "GoReleaser"],
     github: "https://github.com/yatinannam/devpulse",
+  },
+  {
+    slug: "cadence",
+    title: "Cadence",
+    period: "2026",
+    metric: "Pre-alpha · v0.1",
+    tagline:
+      "Turns the devices you already own into one synchronized speaker group: phones join by QR code and play the computer's audio in sync.",
+    points: [
+      "Captures any system audio on Windows through WASAPI loopback and streams it over the local network",
+      "Every device plays each 20 ms slice of audio at the same moment; receivers reconnect and resync on their own",
+      "Single binary that embeds the browser receiver page: no app install, no account, no cloud",
+    ],
+    tech: ["Rust", "TypeScript", "WASAPI", "WebSockets"],
+    github: "https://github.com/yatinannam/cadence",
   },
   {
     slug: "sentinel-ai",

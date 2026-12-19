@@ -4,10 +4,10 @@ import { ArrowDown, Download, Github, Linkedin } from "lucide-react";
 
 const statusRows = [
   { label: "NOW", value: "Technical Intern, Siemens" },
-  { label: "ALSO", value: "Full-Stack Intern, EvoDoc" },
+  { label: "PREV", value: "Full-Stack Intern, EvoDoc" },
   { label: "STUDY", value: "B.Tech CSE (Cybersecurity), SRM · CGPA 9.49" },
   { label: "BASE", value: "Bengaluru, India" },
-  { label: "FOCUS", value: "LLM systems, healthcare software, security" },
+  { label: "FOCUS", value: "Full-stack, AI systems, automation, security" },
 ];
 
 const container = {
@@ -65,9 +65,9 @@ const HeroSection = () => {
           >
             I build production software end to end &mdash; from an LLM
             gateway that cut serving cost by 94% and permission-aware RAG to
-            clinical tools built for SRM Hospital. Currently a technical intern
-            at Siemens and a full-stack intern at EvoDoc, while studying
-            cybersecurity at SRM.
+            Windows desktop tools and clinical software built for SRM Hospital.
+            Currently a technical intern at Siemens, previously a full-stack
+            intern at EvoDoc, while studying cybersecurity at SRM.
           </motion.p>
 
           <motion.div variants={item} className="flex flex-wrap items-center gap-4 mb-12">

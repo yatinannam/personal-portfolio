@@ -4,11 +4,15 @@ import { useRef } from "react";
 const skillGroups = [
   {
     name: "Languages",
-    skills: ["Python", "Java", "C++", "JavaScript", "TypeScript", "Go", "SQL"],
+    skills: ["Python", "JavaScript", "TypeScript", "C#", "Go", "Java", "C++", "Rust", "SQL"],
   },
   {
     name: "Web & Backend",
     skills: ["React", "Next.js", "Node.js", "Express.js", "FastAPI", "REST APIs", "Tailwind CSS"],
+  },
+  {
+    name: "Desktop & Systems",
+    skills: ["Electron", ".NET Framework", "WinRT", "Win32 (P/Invoke)", "CLI Tools", "Linux"],
   },
   {
     name: "Data",
@@ -20,7 +24,7 @@ const skillGroups = [
   },
   {
     name: "Cloud & DevOps",
-    skills: ["AWS", "Docker", "GitHub Actions", "Prometheus", "Grafana", "Linux", "Git"],
+    skills: ["AWS", "Docker", "GitHub Actions", "Prometheus", "Grafana", "Git", "Agile"],
   },
   {
     name: "Security & Fundamentals",
