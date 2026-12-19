@@ -4,7 +4,7 @@ import { useRef } from "react";
 const domains = [
   {
     name: "Full-Stack Engineering",
-    detail: "Production hospital software at EvoDoc, and Cross-Cutting for SRM Hospital",
+    detail: "Production hospital software at EvoDoc, Cross-Cutting for SRM Hospital, and ZeroEmit, a live PWA",
   },
   {
     name: "AI Systems",
@@ -16,7 +16,7 @@ const domains = [
   },
   {
     name: "Systems & Tooling",
-    detail: "A Go observability CLI in devpulse, a CNN in raw x86-64 assembly",
+    detail: "A Windows desktop app in C# and Electron (Island), synced speakers in Rust (Cadence), a Go observability CLI (devpulse)",
   },
 ];
 
@@ -59,9 +59,10 @@ const AboutSection = () => {
           >
             <p>
               I'm a third-year Computer Science &amp; Cybersecurity student
-              at SRM. Right now I'm a technical intern at Siemens, building
-              automation with Asia Pacific teams, and a full-stack intern at
-              EvoDoc, shipping hospital software. Outside of that, I build
+              at SRM. Right now I'm a technical intern at Siemens, automating
+              business workflows with Asia Pacific teams in Agile sprints.
+              Before that I was a full-stack intern at EvoDoc, shipping
+              software for a live hospital deployment. Outside of that, I build
               things nobody assigned me &mdash; a few of them are below. I
               like measuring what I build (cost, latency, test coverage)
               instead of assuming it works, and I bring a security-first habit
